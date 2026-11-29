@@ -1,0 +1,24 @@
+# VerifyJobPostings
+
+> VerifyJobPostings
+
+**[Live demo](https://verifyjobpostings.netlify.app)**: runs in the browser, nothing to install.
+
+## What it is
+VerifyJobPostings
+
+## Try it
+Open https://verifyjobpostings.netlify.app. No signup needed.
+
+## Run it locally
+```bash
+git clone https://github.com/dados924/verifyjobpostings.git
+cd verifyjobpostings
+python3 -m http.server 8080   # then open http://localhost:8080
+```
+
+## Notes
+- Static front end, deployed on Netlify.
+- Built by [@dados924](https://github.com/dados924) / [@mohrecreative](https://x.com/mohrecreative).
+
+Star it if it's useful.
